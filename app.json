@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Celestial Learning",
+    "slug": "celestial-learning",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0f0c29"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.celestiallearning.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f0c29"
+      },
+      "package": "com.celestiallearning.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#7c3aed"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Celestial Learning accède à vos photos pour enrichir vos matières.",
+          "cameraPermission": "Celestial Learning accède à votre caméra pour photographier vos cours."
+        }
+      ]
+    ]
+  }
+}
